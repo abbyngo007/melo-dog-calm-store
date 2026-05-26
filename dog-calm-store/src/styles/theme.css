@@ -1,0 +1,25 @@
+/* ─── Fade Rise ─────────────────────────────────────────────── */
+@keyframes fade-rise {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0);    }
+}
+
+.animate-fade-rise {
+  animation: fade-rise 0.8s ease-out both;
+}
+.animate-fade-rise-delay {
+  animation: fade-rise 0.8s ease-out 0.2s both;
+}
+.animate-fade-rise-delay-2 {
+  animation: fade-rise 0.8s ease-out 0.4s both;
+}
+
+/* ─── Float (clouds) ────────────────────────────────────────── */
+@keyframes float-cloud {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-10px); }
+}
+
+.cloud-float         { animation: float-cloud 8s  ease-in-out infinite; }
+.cloud-float-slow    { animation: float-cloud 12s ease-in-out infinite; }
+.cloud-float-delayed { animation: float-cloud 8s  ease-in-out 4s infinite; }
